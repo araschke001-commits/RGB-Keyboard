@@ -23,7 +23,7 @@
 7. [2026-10-29: In this session, I was trying to download the models for the keycaps to make an assembly with them and the switches in Onshape. I was able to download many models for various sizes and rows of the key](#2026-10-29-in-this-session-i-was-trying-to-download-the-mode)
 8. [2026-10-29: I was still trying to make an assembly with both the PCB and keycaps. Specifically, I was trying to find CAD models of similar keycaps to the ones I am buying for Week 2. This took a really long time](#2026-10-29-i-was-still-trying-to-make-an-assembly-with-both-)
 9. [2026-10-31: I finished the keycaps assembly by first splitting all of the faces of the keycaps (only 1 face per keycap) so I could select the center to place it on the switch. Then I placed all of them on  the sw](#2026-10-31-i-finished-the-keycaps-assembly-by-first-splittin)
-10. [2026-12-14: # Starting Soldering (15/1105  |  1.4%)](#2026-12-14-starting-soldering-151105-14)
+10. [2026-12-14: # Starting Soldering (60/1105  |  5.4%)](#2026-12-14-starting-soldering-601105-54)
 
 ## Design
 
@@ -147,17 +147,17 @@ I finished the keycaps assembly by first splitting all of the faces of the keyca
 
 ## Build
 
-### 2026-12-14: # Starting Soldering (15/1105  |  1.4%)
+### 2026-12-14: # Starting Soldering (60/1105  |  5.4%)
 
 **2h**
 
-# Starting Soldering (15/1105  |  1.4%)
+# Starting Soldering (60/1105  |  5.4%)
 
 In this session, I started on soldering the keyboard, first the LED's since they  were SMD and are probably the hardest, but also since they don't have anything going through them. The switches sometimes have capacitors/diodes going through them, and the Pico has a switch going through it.
 
 I started out trying to use a flat 2mm wide tip to solder since AI recommended it, but then I realized after a long time of struggling with it that it wouldn't work well. I did get the first one done with it, but it took forever. I also was debating on which solder type to use since I had both a thinner lead free one and a thicker leaded one. I figured the leaded one would work better since I can put it on the iron and then touch it to the pad. It was also very hard to place the small SMD components. Luckily, I had ESD tweezers, but my hands are somewhat shaky, so it still isn't easy.
 
-Then I switched to a pointy tip so I could actually get it on the SMD pads. This turned out to work a lot better, but it still took a while because I've almost never soldered before. This project is going to be very fun with 107 of the LED's with 4 SMD pads each, making for 428 pads total, and on top of that 634 through holes, and then about 50 more pads from the Pico. And after all that I'm only 3.5% done with the LED's and 1.4% done overall. I guess I can say goodbye to the next month of my life :(. Anyway, I did the rest of the 15 LED's that I did in this session and called it a night.
+Then I switched to a pointy tip so I could actually get it on the SMD pads. This turned out to work a lot better, but it still took a while because I've almost never soldered before. This project is going to be very fun with 107 of the LED's with 4 SMD pads each, making for 428 pads total, and on top of that 634 through holes, and then about 50 more pads from the Pico. And after all that I'm 14% done with the LED's and 5.4% done overall, which is better than I originally thought (I forgot to multiply 15 by 4) but still not great. I guess I can say goodbye to the next month of my life :(. Anyway, I did the rest of the 15 LED's that I did in this session and called it a night.
 
 Halfway:
 ![RGB Keyboard 1](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/35f7b74bb4f264ba22472f4eede94eeabe36d553ff50ad071cd8df924d9c8098.png)
