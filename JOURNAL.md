@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 3 | 30.41h | 11 |
+| Week 1 | Tier 3 | 30.51h | 11 |
 
 ## Contents
 
@@ -168,7 +168,7 @@ Done:
 
 ### 2026-12-17: # Add More LED's (100/1105 | 9.0%)
 
-**1.4h**
+**1.5h**
 
 # Add More LED's (100/1105 | 9.0%)
 All I did this time was add some more of the LED's to make more progress on the board. I did it in 2 chunks of 5 LED's at a time.
