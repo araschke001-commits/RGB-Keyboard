@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 3 | 34.51h | 13 |
+| Week 1 | Tier 3 | 35.51h | 13 |
 
 ## Contents
 
@@ -204,7 +204,7 @@ Done:
 
 ### 2026-12-20: # A few more LED's (200/1105 | 18.1%)
 
-**2.5h**
+**3.5h**
 
 # A few more LED's (200/1105 | 18.1%)
 Today, I soldered 15 more of the LED's, but accidentally made 5 of them the wrong way and had to redo them.
@@ -223,3 +223,7 @@ Wrong Orientation (triangle is supposed to be in the top right, but it's in the 
 
 Done:
 ![IMG_20261220_130921](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/78d80d6ee36a73c225c6d8fd878e4d3758efad438ce345fc1b7ca6b95f8f4801.jpg)
+
+Not Real:
+
+![RGB Keyboard Swtich Matrix Wiring](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/00c0b2928dcf6de174c255eb2a1804a01c774ed5ebf2552cfda2d954e39970aa.png)
