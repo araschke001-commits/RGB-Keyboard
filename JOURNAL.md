@@ -25,7 +25,7 @@
 9. [2026-10-31: I finished the keycaps assembly by first splitting all of the faces of the keycaps (only 1 face per keycap) so I could select the center to place it on the switch. Then I placed all of them on  the sw](#2026-10-31-i-finished-the-keycaps-assembly-by-first-splittin)
 10. [2026-12-14: # LED's 1/7 (60/1105  |  5.4%)](#2026-12-14-leds-17-601105-54)
 11. [2026-12-17: #LED's 2/7 (100/1105 | 9.0%)](#2026-12-17-leds-27-1001105-90)
-12. [2026-12-17: # LED's 3/8 (140/1105 | 12.7%)](#2026-12-17-leds-38-1401105-127)
+12. [2026-12-17: # LED's 3/7 (140/1105 | 12.7%)](#2026-12-17-leds-37-1401105-127)
 13. [2026-12-20: # LED's 4/8 (200/1105 | 18.1%)](#2026-12-20-leds-48-2001105-181)
 14. [2026-12-23: # LED's 5/8 (280/1105 | 25.3%)](#2026-12-23-leds-58-2801105-253)
 15. [2026-12-29: # LED's 6/8 (360/1105 | 32.6%)](#2026-12-29-leds-68-3601105-326)
@@ -188,11 +188,11 @@ Halfway:
 Done (for this session):
 ![IMG_20261216_170327_3](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/a8cfe8c1e6d4a00b3b3a41de77f20f34db50dc2c9aae8ba596300caaf7e6e9e2.png)
 
-### 2026-12-17: # LED's 3/8 (140/1105 | 12.7%)
+### 2026-12-17: # LED's 3/7 (140/1105 | 12.7%)
 
 **1.5h**
 
-# LED's 3/8 (140/1105 | 12.7%)
+# LED's 3/7 (140/1105 | 12.7%)
 Today, I worked some more on the keyboard, getting 10 more of the LED's done, in batches of 5 again, as usual.
 
 The first 5 went slowly; the soldering iron kept being at too low a temperature, so I had to wait a little for it to heat back up, and at one point I realized I had bumped it down to a lower temperature than it should be. I think I maybe should have increased the heat even more than I did, but I didn't want to harm the only pointy tip I had, which I really need for the rest of these LED's (apparently 72 left, I'm less than 1/3 done with the LED's  T_T).
