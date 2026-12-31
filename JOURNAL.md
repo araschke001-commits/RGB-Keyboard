@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 3 | 40.76h | 16 |
+| Week 1 | Tier 3 | 40.51h | 16 |
 
 ## Contents
 
@@ -29,7 +29,7 @@
 13. [2026-12-20: # LED's 4/7 (200/1105 | 18.1%)](#2026-12-20-leds-47-2001105-181)
 14. [2026-12-23: # LED's 5/7 (280/1105 | 25.3%)](#2026-12-23-leds-57-2801105-253)
 15. [2026-12-29: # LED's 6/7 (360/1105 | 32.6%)](#2026-12-29-leds-67-3601105-326)
-16. [2026-12-29: eyo blud this is such a fake journal idk why youd ever even allow it like these images aren't even from anything similar. anyway the reason why i did this was to check if the coins weren't just entire](#2026-12-29-eyo-blud-this-is-such-a-fake-journal-idk-why-youd)
+16. [2026-12-31: # LED's 7/7 (428/1105 | 38.7%)](#2026-12-31-leds-77-4281105-387)
 
 ## Design
 
@@ -272,16 +272,20 @@ For the last 5, it went similar to the previous 7 with the assembly style and th
 20/20:
 ![IMG_20261229_110903](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/6d52c541dc5e7f8878c5495098644e527881e1413a203db370f9be197c560d55.jpg)
 
-### 2026-12-29: eyo blud this is such a fake journal idk why youd ever even allow it like these images aren't even from anything similar. anyway the reason why i did this was to check if the coins weren't just entire
+### 2026-12-31: # LED's 7/7 (428/1105 | 38.7%)
 
-**2h**
+**1.75h**
 
-eyo blud this is such a fake journal idk why youd ever even allow it like these images aren't even from anything similar. anyway the reason why i did this was to check if the coins weren't just entirely based off of the design weeks but also included the build weeks i really want a p1s
+# LED's 7/7 (428/1105 | 38.7%)
+I finished the LED's in this session, all 107 of them. Now the only SMD component I have left is the Pico, which has much larger pads and is much easier.
 
-![Screenshot 2026-10-08 222838](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/c45472e9102873e41fecf03490e47c0c7e639c8d8b7cdf1564bc16b445b653aa.png)
+I remembered to do it assembly style for all of them this time and switch orientations at the next row. It went faster because the heat was more dialed in, at times almost too hot, so I had to turn it lower. Because the heat was hotter at times, though, it was hard to get the right amount of solder onto the pad, because it either would just stay on the solder wire without going onto the tip or it would be in a much too large glob on the tip. I'm hoping the through hole components go much quicker and I'm able to do more per session, but for quite a few of them, I have to make sure the solder is flush with the surface of the PCB because another component has to go on the other side of it.
 
-![Screenshot 2026-10-08 222934](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/d993cc45563c875e6585b5575919c67da21b2bfd3386c388378f987178bf1f54.png)
+5/17:
+![IMG_20261231_105420](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/06a6b34f200c3b797582b1eb2adcc2d465ef4e3f90b3cbbab28ce2b209af35c4.jpg)
 
-![Screenshot 2026-10-08 223003](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/96f6d559a8f79f34682d32c280ccc17c6c66be3c2fd6c41235c4dfd42946505e.png)
+10/17:
+![IMG_20261231_110520](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/d46d24fccfe4e54674cbd5930832864da4356c0d50dddab4acbe95969681d16c.jpg)
 
-![Screenshot 2026-10-08 223020](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/c19f755c9469d6bb2cf9384aaee3019e209b731c2b2e723012cce3c3b8507556.png)
+17/17 (I didn't see a point in also adding a picture at 15/17):
+![IMG_20261231_111328](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/d19461dd0001531576a339b184d51a37ed462c18907b650a626508f38defdbaf.jpg)
