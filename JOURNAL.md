@@ -28,7 +28,7 @@
 12. [2026-12-17: # LED's 3/8 (140/1105 | 12.7%)](#2026-12-17-leds-38-1401105-127)
 13. [2026-12-20: # LED's 4/8 (200/1105 | 18.1%)](#2026-12-20-leds-48-2001105-181)
 14. [2026-12-23: # LED's 5/8 (280/1105 | 25.3%)](#2026-12-23-leds-58-2801105-253)
-15. [2026-12-29: # 75% Done with LED's (360/1105 | 32.6%)](#2026-12-29-75-done-with-leds-3601105-326)
+15. [2026-12-29: # LED's 6/8 (360/1105 | 32.6%)](#2026-12-29-leds-68-3601105-326)
 16. [2026-12-29: eyo blud this is such a fake journal idk why youd ever even allow it like these images aren't even from anything similar. anyway the reason why i did this was to check if the coins weren't just entire](#2026-12-29-eyo-blud-this-is-such-a-fake-journal-idk-why-youd)
 
 ## Design
@@ -249,11 +249,11 @@ The last 5 were pretty much the same as the previous 5, but they took longer bec
 20/20:
 ![IMG_20261223_153035](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/0f373f27ee14de4c55406157ba265a5c14e27862ee03a8fda45777fd55d4f847.jpg)
 
-### 2026-12-29: # 75% Done with LED's (360/1105 | 32.6%)
+### 2026-12-29: # LED's 6/8 (360/1105 | 32.6%)
 
 **2h**
 
-# 75% Done with LED's (360/1105 | 32.6%)
+# LED's 6/8 (360/1105 | 32.6%)
 For the first 8 LED's, I went back to doing each one individually. I didn't have to wait for it to reheat, so it went a little faster, but still wasn't too fast because I was doing them individually.
 
 For the next 7 (I forgot to take a picture at 5, so I am grouping the remaining of these ones and the next group of 5 together since I didn't change much), I switched to assembly style again. After I finished the 2 from the last group to make it 10 LED's, I tested them by putting a switch over them, which is when I realized that the LED's weren't quite centered, so the switch wasn't able to quite fit flat against the PCB. It doesn't seem to be too much of an issue, but I guess I'll see when I try to put the switches on along with the plate. The heat wasn't quite as good for these, so it took longer.
