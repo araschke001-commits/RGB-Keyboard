@@ -23,7 +23,7 @@
 7. [2026-10-29: In this session, I was trying to download the models for the keycaps to make an assembly with them and the switches in Onshape. I was able to download many models for various sizes and rows of the key](#2026-10-29-in-this-session-i-was-trying-to-download-the-mode)
 8. [2026-10-29: I was still trying to make an assembly with both the PCB and keycaps. Specifically, I was trying to find CAD models of similar keycaps to the ones I am buying for Week 2. This took a really long time](#2026-10-29-i-was-still-trying-to-make-an-assembly-with-both-)
 9. [2026-10-31: I finished the keycaps assembly by first splitting all of the faces of the keycaps (only 1 face per keycap) so I could select the center to place it on the switch. Then I placed all of them on  the sw](#2026-10-31-i-finished-the-keycaps-assembly-by-first-splittin)
-10. [2026-12-14: # LED's 1/8 (60/1105  |  5.4%)](#2026-12-14-leds-18-601105-54)
+10. [2026-12-14: # LED's 1/7 (60/1105  |  5.4%)](#2026-12-14-leds-17-601105-54)
 11. [2026-12-17: #LED's 2/8 (100/1105 | 9.0%)](#2026-12-17-leds-28-1001105-90)
 12. [2026-12-17: # LED's 3/8 (140/1105 | 12.7%)](#2026-12-17-leds-38-1401105-127)
 13. [2026-12-20: # LED's 4/8 (200/1105 | 18.1%)](#2026-12-20-leds-48-2001105-181)
@@ -153,11 +153,11 @@ I finished the keycaps assembly by first splitting all of the faces of the keyca
 
 ## Build
 
-### 2026-12-14: # LED's 1/8 (60/1105  |  5.4%)
+### 2026-12-14: # LED's 1/7 (60/1105  |  5.4%)
 
 **2h**
 
-# LED's 1/8 (60/1105  |  5.4%)
+# LED's 1/7 (60/1105  |  5.4%)
 
 In this session, I started on soldering the keyboard, first the LED's since they  were SMD and are probably the hardest, but also since they don't have anything going through them. The switches sometimes have capacitors/diodes going through them, and the Pico has a switch going through it.
 
