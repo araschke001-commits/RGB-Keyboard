@@ -26,7 +26,7 @@
 10. [2026-12-14: # LED's 1/7 (60/1105  |  5.4%)](#2026-12-14-leds-17-601105-54)
 11. [2026-12-17: #LED's 2/7 (100/1105 | 9.0%)](#2026-12-17-leds-27-1001105-90)
 12. [2026-12-17: # LED's 3/7 (140/1105 | 12.7%)](#2026-12-17-leds-37-1401105-127)
-13. [2026-12-20: # LED's 4/8 (200/1105 | 18.1%)](#2026-12-20-leds-48-2001105-181)
+13. [2026-12-20: # LED's 4/7 (200/1105 | 18.1%)](#2026-12-20-leds-47-2001105-181)
 14. [2026-12-23: # LED's 5/8 (280/1105 | 25.3%)](#2026-12-23-leds-58-2801105-253)
 15. [2026-12-29: # LED's 6/8 (360/1105 | 32.6%)](#2026-12-29-leds-68-3601105-326)
 16. [2026-12-29: eyo blud this is such a fake journal idk why youd ever even allow it like these images aren't even from anything similar. anyway the reason why i did this was to check if the coins weren't just entire](#2026-12-29-eyo-blud-this-is-such-a-fake-journal-idk-why-youd)
@@ -205,11 +205,11 @@ Halfway:
 Done:
 ![IMG_20261217_163248](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/603097135747e1ebf74af564e3c17246aa5752d07c164ad3651fc4634206ee7e.jpg)
 
-### 2026-12-20: # LED's 4/8 (200/1105 | 18.1%)
+### 2026-12-20: # LED's 4/7 (200/1105 | 18.1%)
 
 **2.5h**
 
-# LED's 4/8 (200/1105 | 18.1%)
+# LED's 4/7 (200/1105 | 18.1%)
 Today, I soldered 15 more of the LED's, but accidentally made 5 of them the wrong way and had to redo them.
 
 For the first 5, it went decently smoothly, still taking quite a while because of the soldering iron having to reheat and getting the right amount of solder on the pads.
