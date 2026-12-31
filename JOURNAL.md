@@ -27,7 +27,7 @@
 11. [2026-12-17: #LED's 2/7 (100/1105 | 9.0%)](#2026-12-17-leds-27-1001105-90)
 12. [2026-12-17: # LED's 3/7 (140/1105 | 12.7%)](#2026-12-17-leds-37-1401105-127)
 13. [2026-12-20: # LED's 4/7 (200/1105 | 18.1%)](#2026-12-20-leds-47-2001105-181)
-14. [2026-12-23: # LED's 5/8 (280/1105 | 25.3%)](#2026-12-23-leds-58-2801105-253)
+14. [2026-12-23: # LED's 5/7 (280/1105 | 25.3%)](#2026-12-23-leds-57-2801105-253)
 15. [2026-12-29: # LED's 6/8 (360/1105 | 32.6%)](#2026-12-29-leds-68-3601105-326)
 16. [2026-12-29: eyo blud this is such a fake journal idk why youd ever even allow it like these images aren't even from anything similar. anyway the reason why i did this was to check if the coins weren't just entire](#2026-12-29-eyo-blud-this-is-such-a-fake-journal-idk-why-youd)
 
@@ -227,11 +227,11 @@ Wrong Orientation (triangle is supposed to be in the top right, but it's in the 
 Done:
 ![IMG_20261220_130921](https://halflife.hackclub-assets.com/sessions/C7XTeoGu1WMIOvASw16iCwtNdoTXkQ5G/78d80d6ee36a73c225c6d8fd878e4d3758efad438ce345fc1b7ca6b95f8f4801.jpg)
 
-### 2026-12-23: # LED's 5/8 (280/1105 | 25.3%)
+### 2026-12-23: # LED's 5/7 (280/1105 | 25.3%)
 
 **2.25h**
 
-# LED's 5/8 (280/1105 | 25.3%)
+# LED's 5/7 (280/1105 | 25.3%)
 I got quite a bit more LED's soldered today, 20 more, now up to 70 LED's out of the 107, so 65% done with them. For all of the ones I did, I double checked to make sure they were facing the correct way and that they would fit under the switch by putting one of them on top for all of them.
 
 The first 10 were pretty much the same as before, with the same orientation. I went back into doing one at a time for these, which was probably why they took longer than the rest. The heat wasn't great for these and I had to wait for it to reheat.
